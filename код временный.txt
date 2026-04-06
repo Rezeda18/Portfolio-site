@@ -1,0 +1,74 @@
+‹!DOCTYPE html>
+<head>
+‹meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta
+charset="utf-8" />
+‹link rel="stylesheet" href="globals.css" />
+‹link rel="stylesheet" href="style.css" />
+</head>
+<body>
+‹div
+class="screen">
+‹img class="element" src="img/10334489-1.png" />
+<img
+class="img" src="img/10334490-1.png"/>
+<img class="element-2" src="img/10378816-1.png" />
+<img
+class="element-3" src="img/10378801-1.png" />
+</div>
+</body>
+</html>
+
+css1:
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css
+* {
+-webkit-font-smoothing: antialiased;
+box-sizing: border-box;
+htmi,
+body
+margin: 0px;
+height: 100%;
+a blue
+color
+as a generic focus style */
+button: focus-visible
+outline:
+2px solid #4a90e2 limportant;
+outline:
+-webkit-focus-ring-color auto 5px limportant;
+a (
+text-decoration: none;
+}
+
+CSS2:
+- screen (
+background-color: #fff0e9;
+width: 100%;
+min-width: 1920px;
+min-height: 775px;
+position: relative;
+- screen element {
+position: absolute;
+width: 76.82%;
+height: 63.48%;
+top: 36.52%;
+left: 23.18%;
+• screen -img (
+position: absolute;
+width: 36.41%;
+height: 68.13%;
+top: 31.87%;
+left: 63.59%;
+• screen . element-2 (
+position: absolute;
+width: 58.28%;
+height: 34.58%;
+top: 65.42%;
+left: 41.72%;
+. screen element -3 {
+position: absolute;
+width: 45.73%;
+height: 34.84%;
+top: 65.16%;
+left: 54.27%;
+}

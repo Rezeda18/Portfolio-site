@@ -1,0 +1,1796 @@
+/* =============================================
+   Page1 — Башлы Кеше
+   ============================================= */
+
+/* Основной контейнер */
+.frame {
+  background-color: #fff0e9;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 30px 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* =============================================
+   ШАПКА (как на главной, 75%)
+   ============================================= */
+.div-19 {
+  display: flex;
+  width: 100%;
+  max-width: 1020px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.frame .group-6 {
+  width: 48px;
+  height: 48px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.frame .text-wrapper-20 {
+  font-family: "Inter";
+  font-weight: 500;
+  color: #242426;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.logo-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.logo-text-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: text-shadow 0.3s ease;
+}
+
+.logo-text-link:hover {
+  text-shadow: 0 0 10px rgba(252, 164, 224, 0.6), 0 0 20px rgba(252, 164, 224, 0.4);
+}
+
+.frame .div-20 {
+  display: inline-flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.frame .text-wrapper-21 {
+  font-family: "Inter";
+  font-weight: 500;
+  color: #242426;
+  font-size: 18px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: none;
+  transition: text-shadow 0.3s ease;
+}
+
+.frame .text-wrapper-21:hover {
+  text-shadow: 0 0 10px rgba(252, 164, 224, 0.6), 0 0 20px rgba(252, 164, 224, 0.4);
+}
+
+/* =============================================
+   HERO СЕКЦИЯ
+   ============================================= */
+.hero-section {
+  position: relative;
+  width: 100%;
+  max-width: 1020px;
+  height: 705px;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: visible;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  pointer-events: none;
+  margin-top: 30px;
+}
+
+.hero-title {
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  margin: 0 0 18px 0;
+}
+
+.hero-subtitle {
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: italic;
+  color: #242426;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  max-width: none;
+  margin: 0 auto;
+}
+
+.hero-screens {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hero-screen {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+  z-index: 2;
+  animation: hero-float 3s ease-in-out infinite;
+}
+
+.hero-screen.h1 {
+  width: 281px;
+  top: 100px;
+  left: calc(50% - 320px - 281px);
+  --rotate: -5deg;
+  animation-delay: 0s;
+}
+
+/* херо4: правее текста на 30px, выровнен по высоте с текстом */
+.hero-screen.h4 {
+  width: 299px;
+  top: 100px;
+  left: calc(50% + 320px);
+  --rotate: 5deg;
+  animation-delay: 0.75s;
+}
+
+/* херо2: ниже текста на 95px, по центру слева */
+.hero-screen.h2 {
+  width: 298px;
+  top: calc(100px + 90px + 95px - 30px);
+  left: calc(50% - 298px - 37px);
+  --rotate: -5deg;
+  animation-delay: 1.5s;
+}
+
+/* херо3: на той же высоте, что херо2, 75px отступ справа по горизонтали */
+.hero-screen.h3 {
+  width: 256px;
+  top: calc(100px + 90px + 95px);
+  left: calc(50% + 38px);
+  --rotate: -3deg;
+  animation-delay: 2.25s;
+}
+
+@keyframes hero-float {
+  0% {
+    transform: translateY(0) rotate(var(--rotate, 0deg));
+  }
+  50% {
+    transform: translateY(-6px) rotate(var(--rotate, 0deg));
+  }
+  100% {
+    transform: translateY(0) rotate(var(--rotate, 0deg));
+  }
+}
+
+/* =============================================
+   СЕКЦИЯ "О ПРОЕКТЕ"
+   ============================================= */
+.about-section {
+  position: relative;
+  width: 1360px;
+  height: 788px;
+  margin-top: 0;
+  margin-bottom: 140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-bg-star {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.about-bg-star img {
+  width: 1224px;
+  height: auto;
+  display: block;
+}
+
+.about-row {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  display: flex;
+  gap: 15px;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.about-card {
+  border-radius: 24px;
+  padding: 45px 30px;
+  box-sizing: border-box;
+}
+
+.about-card.card-green:first-child {
+  width: fit-content;
+  flex-shrink: 0;
+  padding: 81px 40px;
+  box-sizing: border-box;
+}
+
+.about-card.card-green:nth-child(2) {
+  width: fit-content;
+  padding: 56px 40px;
+}
+
+.card-green {
+  background-color: #11a253;
+  color: #ffffff;
+}
+
+.about-card-title {
+  font-family: "Inter";
+  font-weight: 800;
+  font-size: 36px;
+  color: #ffffff;
+  margin-bottom: 56px;
+}
+
+.about-text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-text {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: normal;
+  margin: 0;
+}
+
+.about-text strong {
+  font-family: "Inter";
+  font-weight: 600;
+}
+
+/* Команда */
+.team-group {
+  margin-bottom: 32px;
+}
+
+.team-title {
+  font-family: "Inter";
+  font-weight: 600;
+  font-size: 20px;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+}
+
+.team-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  max-width: 420px;
+}
+
+.team-member a.team-photo-link {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: visible;
+}
+
+.team-photo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.team-photo:hover {
+  transform: scale(1.3);
+  z-index: 10;
+}
+
+.team-bullet {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.4;
+  display: block;
+  width: auto;
+  white-space: nowrap;
+}
+
+.team-name {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.3;
+  display: block;
+  width: 130px;
+}
+
+.team-link {
+  text-decoration: none;
+  color: #ffffff;
+  display: inline-block;
+  position: relative;
+  transition: filter 0.3s ease;
+}
+
+.team-link:hover {
+  color: #ffffff;
+  transform: scale(1.05);
+  text-shadow: 0 0 10px #FF5B01, 0 0 20px #FF5B01, 0 0 30px #FF5B01;
+}
+
+/* Инструменты */
+.tools-group {
+  margin-top: 0;
+}
+
+.tools-icons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.tool-icon {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* =============================================
+   СЕКЦИЯ "РЕЗУЛЬТАТ"
+   ============================================= */
+.results-section {
+  width: 100%;
+  margin-bottom: 140px;
+  position: relative;
+}
+
+.results-clip {
+  overflow: hidden;
+  width: calc(100% + 510px);
+  margin-left: -255px;
+}
+
+.results-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.results-title-text {
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: 64px;
+  max-width: 1020px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.results-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.results-row:active {
+  cursor: grabbing;
+}
+
+.results-row img {
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.row-left {
+  justify-content: flex-start;
+}
+
+.row-right {
+  justify-content: flex-end;
+}
+
+.result-img {
+  width: 248px;
+  height: auto;
+  aspect-ratio: 0.5;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* =============================================
+   СЕКЦИЯ "РЕНДЕР И ПЛАКАТ"
+   ============================================= */
+.render-section {
+  width: 100%;
+  max-width: 1020px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 140px;
+}
+
+.render-title-text {
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: 64px;
+}
+
+.render-row {
+  display: flex;
+  gap: 56px;
+  align-items: flex-start;
+}
+
+.render-collage {
+  flex: 0 0 auto;
+}
+
+.render-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 8px;
+}
+
+.render-grid .render-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.render-poster {
+  flex: 0 0 auto;
+  align-self: flex-start;
+}
+
+.render-poster img {
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  display: block;
+}
+
+/* =============================================
+   СЕКЦИЯ "СТРУКТУРА И ДЕМОНСТРАЦИЯ"
+   ============================================= */
+.structure-section {
+  width: 100%;
+  max-width: 1020px;
+  margin-bottom: 140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.structure-title-text {
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: 64px;
+}
+
+.structure-row {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.structure-image {
+  flex: 1;
+  max-width: 675px;
+}
+
+.structure-image img {
+  width: auto;
+  height: 522px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.structure-video {
+  flex: 1;
+  max-width: 675px;
+}
+
+.structure-video video {
+  width: auto;
+  height: 522px;
+  border-radius: 32px;
+  object-fit: cover;
+  background: #000;
+}
+
+/* =============================================
+   ЗАГОЛОВОК "ДРУГИЕ ПРОЕКТЫ"
+   ============================================= */
+.frame .text-wrapper-9 {
+  width: 100%;
+  max-width: 1020px;
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: 64px;
+  box-sizing: border-box;
+}
+
+/* =============================================
+   СЕТКА ПРОЕКТОВ (как на главной, 75%)
+   ============================================= */
+.projects-scroll {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 60px;
+  overflow-x: auto;
+  overflow: visible;
+  width: 100%;
+  max-width: 1020px;
+  scrollbar-width: none;
+}
+
+.projects-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.projects-scroll .project-card {
+  flex-shrink: 0;
+  width: 330px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 354px 15px 18px 15px;
+  border-radius: 24px;
+  border: 1px solid #ff5b01;
+  background-color: #FFE3D7;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+}
+
+.projects-scroll .project-card img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.projects-scroll .project-card:hover {
+  transform: scale(0.97);
+  box-shadow: 0 8px 20px rgba(36, 36, 38, 0.15);
+}
+
+.frame .div-8,
+.frame .div-9,
+.frame .div-12,
+.frame .div-13 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 354px 15px 18px 15px;
+  border-radius: 24px;
+  border: 1px solid #ff5b01;
+  background-color: #FFE3D7;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+}
+
+.frame .div-8:hover,
+.frame .div-9:hover,
+.frame .div-12:hover,
+.frame .div-13:hover {
+  transform: scale(0.97);
+  box-shadow: 0 8px 20px rgba(36, 36, 38, 0.15);
+}
+
+.frame .img-2,
+.frame .img-3,
+.frame .rectangle-2,
+.frame .img-4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 24px 24px 0 0;
+}
+
+.frame .text-wrapper-10 {
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter";
+  font-weight: 600;
+  color: #242426;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .flexcontainer-2,
+.frame .flexcontainer-3,
+.frame .flexcontainer-4,
+.frame .flexcontainer-5 {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.frame .text {
+  align-self: stretch;
+  font-family: "Inter";
+  font-weight: 400;
+  color: #242426;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .span {
+  font-family: "Inter";
+  font-weight: 400;
+  color: #242426;
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+.frame .div-6 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.frame .div-wrapper,
+.frame .div-wrapper-2,
+.frame .div-wrapper-3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 18px;
+  border-radius: 75px;
+  border: 1px solid #ff5b01;
+}
+
+.frame .text-wrapper-11,
+.frame .text-wrapper-14,
+.frame .text-wrapper-15 {
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter";
+  font-weight: 400;
+  color: #242426;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.frame .div-7,
+.frame .div-11 {
+  display: inline-flex;
+  height: 30px;
+  align-items: flex-start;
+}
+
+.frame .div-7 a {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.frame .image,
+.frame .image-2,
+.frame .image-3,
+.frame .image-4,
+.frame .image-5,
+.frame .image-6,
+.frame .image-7 {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: -6px;
+}
+
+.frame .image:first-child,
+.frame .image-6:first-child,
+.frame .image-7:first-child {
+  margin-left: 0;
+}
+
+/* VR DnD специфика */
+.frame .div-10 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.frame .text-wrapper-12 {
+  width: 197px;
+  max-width: 197px;
+  margin-top: -1px;
+  font-family: "Inter";
+  font-weight: 600;
+  color: #242426;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-13 {
+  width: 197px;
+  max-width: 197px;
+  margin-top: -8px;
+  font-family: "Inter";
+  font-weight: 600;
+  color: #242426;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+/* =============================================
+   ФУТЕР (как на главной, 75%)
+   ============================================= */
+.footer-section {
+  width: 100%;
+  max-width: 1020px;
+  padding-top: 30px;
+  margin-top: 50px;
+  border-top: 2px solid #FF5B01;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.footer-right .figma-text {
+  margin: 0;
+  text-align: right;
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.footer-copyright {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  margin: 0;
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 18px;
+  color: #242426;
+  text-align: right;
+  line-height: 1.3;
+}
+
+.frame .div-14 {
+  display: flex;
+  flex-direction: column;
+  width: 263px;
+  max-width: 263px;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.frame .text-wrapper-16 {
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Inter";
+  font-weight: 500;
+  color: #242426;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div-15 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  align-self: stretch;
+  width: 100%;
+}
+
+.frame .div-16,
+.frame .div-17 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.frame .text-wrapper-17 {
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter";
+  font-weight: 500;
+  color: #242426;
+  font-size: 18px;
+  white-space: nowrap;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.shmyaglya-wrapper {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  position: relative;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.shmyaglya-wrapper .ellipse,
+.shmyaglya-wrapper .ellipse-hover {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 0.3s ease;
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: none;
+}
+
+.shmyaglya-wrapper .ellipse-hover {
+  opacity: 0;
+}
+
+.shmyaglya-wrapper:hover .ellipse {
+  opacity: 0;
+}
+
+.shmyaglya-wrapper:hover .ellipse-hover {
+  opacity: 1;
+}
+
+.page-memory .shmyaglya-wrapper {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  position: relative;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.page-memory .shmyaglya-wrapper .ellipse,
+.page-memory .shmyaglya-wrapper .ellipse-hover {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 0.3s ease;
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: none;
+}
+
+.page-memory .shmyaglya-wrapper .ellipse {
+  opacity: 1;
+}
+
+.page-memory .shmyaglya-wrapper .ellipse-hover {
+  opacity: 0;
+}
+
+.page-memory .shmyaglya-wrapper:hover .ellipse {
+  opacity: 0;
+}
+
+.page-memory .shmyaglya-wrapper:hover .ellipse-hover {
+  opacity: 1;
+}
+
+.frame .figma-link {
+  text-decoration: none;
+  cursor: pointer;
+  display: inline;
+  text-align: right;
+}
+
+.frame .element {
+  font-family: "Inter";
+  font-weight: 500;
+  color: #242426;
+  font-size: 15px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div-18 {
+  font-family: "Inter";
+  font-weight: 500;
+  color: transparent;
+  font-size: 15px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .text-wrapper-18,
+.frame .text-wrapper-19 {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.frame .text-wrapper-18 {
+  color: #11a253;
+}
+
+.frame .text-wrapper-19 {
+  color: #ff5b01;
+}
+
+.frame .figma-link {
+  text-decoration: none;
+  cursor: pointer;
+  display: inline;
+}
+
+.frame .figma-link:hover .text-wrapper-18 {
+  text-shadow: 0 2px 8px rgba(255, 91, 1, 0.6), 0 4px 16px rgba(255, 91, 1, 0.4);
+}
+
+.frame .figma-link:hover .text-wrapper-19 {
+  text-shadow: 0 2px 8px rgba(255, 91, 1, 0.8), 0 4px 16px rgba(255, 91, 1, 0.6);
+}
+
+/* =============================================
+   КНОПКА "НАВЕРХ"
+   ============================================= */
+.scroll-to-top {
+  position: fixed;
+  right: 105px;
+  bottom: 40px;
+  width: 90px;
+  height: 90px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0);
+  transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.3s ease;
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-to-top:hover {
+  animation: bounce-up 0.6s ease infinite;
+}
+
+.scroll-to-top img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+@keyframes bounce-up {
+  0% { transform: translateY(0); }
+  30% { transform: translateY(-12px); }
+  60% { transform: translateY(0); }
+  80% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* =============================================
+   АДАПТИВ
+   ============================================= */
+@media (max-width: 1920px) {
+  .frame { padding: 30px 210px; }
+  .scroll-to-top { right: 105px; }
+}
+
+@media (max-width: 1600px) {
+  .frame { padding: 30px 120px; }
+  .scroll-to-top { right: 60px; }
+  .hero-screen.h1 { left: 40px; }
+  .hero-screen.h2 { left: 200px; }
+  .hero-screen.h3 { right: 200px; }
+  .hero-screen.h4 { right: 40px; }
+}
+
+@media (max-width: 1400px) {
+  .frame { padding: 30px 60px; }
+  .scroll-to-top { right: 30px; }
+}
+
+@media (max-width: 1200px) {
+  .frame { padding: 30px 30px; }
+  .scroll-to-top { right: 15px; }
+  .structure-row { flex-direction: column; }
+  .structure-image, .structure-video { max-width: none; }
+}
+
+@media (max-width: 1000px) {
+  .frame { padding: 30px 15px; }
+  .projects-grid {
+    grid-template-columns: 1fr;
+    max-width: 330px;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-row { flex-direction: column; }
+  .about-card { width: 100%; max-width: none; }
+  .hero-section { height: 400px; }
+  .hero-screen.h1 { width: 160px; top: 10px; left: 20px; }
+  .hero-screen.h2 { width: 160px; top: 40px; left: 150px; }
+  .hero-screen.h3 { width: 180px; top: 20px; right: 150px; }
+  .hero-screen.h4 { width: 170px; top: 30px; right: 20px; }
+  .scroll-to-top { right: 20px; bottom: 20px; width: 64px; height: 64px; }
+  .scroll-to-top img { width: 64px; height: 64px; }
+}
+
+@media (max-width: 700px) {
+  .div-19 { flex-direction: column; gap: 12px; }
+  .frame .div-20 { gap: 18px; }
+  .footer-section { flex-direction: column; gap: 18px; }
+  .hero-section { height: 320px; }
+  .hero-title { font-size: 36px; }
+  .hero-subtitle { font-size: 15px; }
+  .about-bg-star img { width: 300px; }
+}
+
+@media (max-width: 600px) {
+  .scroll-to-top { right: 12px; bottom: 12px; width: 48px; height: 48px; }
+  .scroll-to-top img { width: 48px; height: 48px; }
+}
+
+/* Курсорные звёзды */
+.cursor-star {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9996;
+  clip-path: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(60 50 50)'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(120 50 50)'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(60 50 50)'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(120 50 50)'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation: star-fade 1.2s ease-out forwards;
+}
+
+@keyframes star-fade {
+  0% { opacity: 1; transform: scale(1) rotate(0deg); }
+  100% { opacity: 0; transform: scale(0.3) rotate(360deg); }
+}
+
+.cursor-star-burst {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9996;
+  clip-path: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(60 50 50)'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(120 50 50)'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(60 50 50)'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(120 50 50)'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation: star-burst 0.8s ease-out forwards;
+}
+
+@keyframes star-burst {
+  0% { opacity: 1; transform: translate(0, 0) scale(1) rotate(0deg); }
+  100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.3) rotate(360deg); }
+}
+
+/* =============================================
+   СТРАНИЦА БЛУМИ (Page2)
+   ============================================= */
+
+.page-bloomy .about-row {
+  align-items: flex-end;
+}
+
+.page-bloomy .about-card.card-green:nth-child(2) {
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.page-bloomy .team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.page-bloomy .team-title {
+  white-space: nowrap;
+}
+
+.page-bloomy .team-bullet {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.4;
+  display: block;
+  width: auto;
+  white-space: nowrap;
+}
+
+.page-bloomy .results-clip {
+  overflow: visible;
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+.page-bloomy .results-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+/* =============================================
+   СТРАНИЦА VR DnD (Page3)
+   ============================================= */
+
+/* Hero — лого над заголовком */
+.page-vrdnd .hero-section {
+  height: auto;
+  min-height: 500px;
+}
+
+.page-vrdnd .hero-logo-vrdnd {
+  display: block;
+  width: 260px;
+  height: auto;
+  margin: 0 auto 24px;
+  object-fit: contain;
+  animation: hero-float 3s ease-in-out infinite;
+}
+
+.page-vrdnd .hero-content {
+  margin-top: 30px;
+}
+
+.page-vrdnd .team-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  max-width: 420px;
+}
+
+.page-vrdnd .team-member {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team-member a:has(.team-photo) {
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.team-member a:has(.team-photo) .team-photo {
+  display: block;
+}
+
+.page-vrdnd .team-member a:has(.team-photo),
+.page-vrdnd .team-member a.team-photo {
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.page-vrdnd .team-member a:has(.team-photo) .team-photo,
+.page-vrdnd .team-member a.team-photo .team-photo {
+  display: block;
+}
+
+.page-vrdnd .team-photo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.page-vrdnd .team-photo:hover {
+  transform: scale(1.3);
+  z-index: 10;
+}
+
+.page-vrdnd .team-name {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.3;
+  display: block;
+  width: 130px;
+}
+
+.page-vrdnd .team-link {
+  text-decoration: none;
+  color: #ffffff;
+  display: inline-block;
+  position: relative;
+  transition: filter 0.3s ease;
+}
+
+.page-vrdnd .team-link:hover {
+  color: #ffffff;
+  transform: scale(1.05);
+  text-shadow: 0 0 10px #FF5B01, 0 0 20px #FF5B01, 0 0 30px #FF5B01;
+}
+
+.page-vrdnd .team-photo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.page-vrdnd .team-photo:hover {
+  transform: scale(1.3);
+  z-index: 10;
+}
+
+.page-vrdnd .team-link {
+  text-decoration: none;
+  color: #ffffff;
+  display: inline-block;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.page-vrdnd .results-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.page-vrdnd .results-section {
+  margin-bottom: 140px;
+}
+
+.page-vrdnd .results-collage {
+  width: 100%;
+  overflow: visible;
+  margin-left: 220px;
+  margin-right: 0;
+}
+
+.page-vrdnd .results-pairs {
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: visible;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.page-vrdnd .results-pair {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.page-vrdnd .results-pair .results-img {
+  height: auto;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.page-vrdnd .render-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.page-vrdnd .render-collage {
+  width: 100%;
+  overflow: visible;
+}
+
+.page-vrdnd .render-pairs {
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: visible;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.page-vrdnd .render-pair {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.page-vrdnd .render-pair:not(:last-child) {
+  margin-right: 40px;
+}
+
+.page-vrdnd .render-pair .render-img {
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.page-vrdnd .render-pair .render-img + .render-img {
+  margin-left: 40px;
+}
+
+.page-vrdnd .render-poster {
+  display: none;
+}
+
+/* =============================================
+   СТРАНИЦА MEMORYBLOOM (Page4)
+   ============================================= */
+
+.page-memory .hero-logo-vrdnd {
+  display: none;
+}
+
+.page-memory .about-row {
+  align-items: flex-end;
+}
+
+.page-memory .about-card.card-green:first-child {
+  padding: 56px 40px;
+  width: fit-content;
+}
+
+.page-memory .about-card.card-green:nth-child(2) {
+  padding: 56px 40px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.page-memory .team-name {
+  width: auto;
+}
+
+.page-memory .team-list {
+  max-width: none;
+  grid-template-columns: auto;
+  display: block;
+}
+
+.page-memory .team-group {
+  width: 100%;
+}
+
+.page-memory .tools-group .team-title {
+  white-space: nowrap;
+}
+
+.page-memory .hero-screen {
+  width: auto;
+  height: auto;
+}
+
+.page-memory .hero-section {
+  height: auto;
+  min-height: 700px;
+  margin-bottom: 60px;
+}
+
+.page-memory .hero-screen.h1 {
+  width: auto;
+  left: calc(50% - 320px - 281px + 30px);
+}
+
+.page-memory .hero-screen.h2 {
+  width: auto;
+  left: calc(50% - 298px - 37px + 30px);
+}
+
+.page-memory .hero-screen.h3 {
+  width: auto;
+  left: calc(50% + 38px + 30px);
+}
+
+.page-memory .hero-screen.h4 {
+  width: auto;
+  left: calc(50% + 320px + 30px);
+}
+
+.page-memory .hero-screen .img {
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.page-memory .results-pair .results-img {
+  height: auto;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.page-memory .onboarding-section {
+  width: 100%;
+  margin-bottom: 140px;
+}
+
+.page-memory .onboarding-title-text {
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: 64px;
+  max-width: 1020px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page-memory .onboarding-collage {
+  width: 100%;
+  overflow: visible;
+  margin-left: 220px;
+  margin-right: 0;
+}
+
+.page-memory .onboarding-pairs {
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: visible;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.page-memory .onboarding-pair {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.page-memory .onboarding-pair .onboarding-img {
+  height: auto;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.page-memory .banner-section {
+  width: 100%;
+  margin-bottom: 140px;
+}
+
+.page-memory .banner-title-text {
+  font-family: "Inter";
+  font-weight: 800;
+  color: #242426;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: 64px;
+  max-width: 1020px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page-memory .banner-collage {
+  width: 100%;
+  overflow: visible;
+  margin-left: 220px;
+  margin-right: 0;
+}
+
+.page-memory .banner-pairs {
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: visible;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.page-memory .banner-pair {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.page-memory .banner-pair .banner-img {
+  height: auto;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* =============================================
+   СТРАНИЦА ARTISORA (Page5)
+   ============================================= */
+
+.page-artisora .hero-screen {
+  width: auto;
+  height: auto;
+}
+
+.page-artisora .hero-screen.h1 {
+  top: calc(100px - 20px);
+  left: calc(50% - 320px - 281px + 70px);
+}
+
+.page-artisora .hero-screen.h2 {
+  top: calc(100px + 90px + 95px - 30px + 20px);
+  left: calc(50% - 298px - 37px + 140px);
+}
+
+.page-artisora .hero-screen.h3 {
+  left: calc(50% + 38px + 20px);
+}
+
+.page-artisora .hero-screen.h4 {
+  top: calc(100px - 50px);
+  left: calc(50% + 320px - 20px);
+}
+
+.page-artisora .team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: none;
+}
+
+.page-artisora .about-row {
+  align-items: flex-end;
+}
+
+.page-artisora .about-card.card-green:nth-child(2) {
+  padding: 56px 40px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.page-artisora .team-bullet {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.4;
+  display: block;
+  width: auto;
+  white-space: nowrap;
+}
+
+.page-artisora .results-collage {
+  width: 100%;
+  overflow: visible;
+  margin-left: 240px;
+  margin-right: 0;
+}
+
+.page-artisora .results-pairs {
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: visible;
+  cursor: grab;
+  position: relative;
+  will-change: transform;
+}
+
+.page-artisora .results-pair {
+  display: inline-flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.page-artisora .results-pair .results-img {
+  height: auto;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: top;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.site-link-section {
+  width: 100%;
+  max-width: 1020px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: -60px;
+  margin-bottom: 140px;
+  text-align: center;
+}
+
+.site-link-btn {
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 24px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.site-link-btn:hover {
+  transform: scale(1.05);
+}
+
+.site-link-bracket {
+  color: #11A253;
+}
+
+.site-link-word1 {
+  color: #11A253;
+}
+
+.site-link-word2 {
+  color: #FF5B01;
+}
+
+.vortex-star {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9996;
+  clip-path: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(60 50 50)'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(120 50 50)'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(60 50 50)'/%3E%3Crect x='43' y='5' width='14' height='90' fill='%23000' transform='rotate(120 50 50)'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation: vortex-fade 0.6s ease-out forwards;
+  transform-origin: center center;
+}
+
+@keyframes vortex-fade {
+  0% { opacity: 1; transform: scale(1) rotate(0deg); }
+  100% { opacity: 0; transform: scale(0.3) rotate(180deg); }
+}
+
+/* =============================================
+   СТРАНИЦА БАШЛЫ КЕШЕ (Page1)
+   ============================================= */
+
+.page-bashly .about-row {
+  align-items: flex-end;
+}
+
+.page-bashly .about-card.card-green:first-child {
+  padding: 56px 40px;
+}
